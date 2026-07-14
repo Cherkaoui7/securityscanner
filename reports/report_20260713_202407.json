@@ -1,0 +1,88 @@
+{
+    "scan_type": "Custom Scan: C:/Users/USER/Documents/ofppt_eff",
+    "timestamp": "2026-07-13T20:24:07.818504",
+    "total_scanned": 16,
+    "threats_found": 0,
+    "results": [
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\DOMINATORES_Rapport_Projet.docx",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\Rapport_stage_Complet.docx",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\Rapport_stage__Complet.pdf",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\cloud\\cloud_computing.html",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\cloud\\cloud_native.html",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\cloud\\commandes_docker.html",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\cloud\\Docker.html",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\cloud\\node&express.html",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\cloud\\Rabbit&postman.html",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\revision\\Agile_Exam_Patterns.pdf",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\revision\\Cloud_Exam_Essentials.pdf",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\revision\\Guide_Laravel_OFPPT.pdf",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\revision\\Guide_Preparation_Projet_Web.pdf",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\revision\\Guide_React_OFPPT.pdf",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\revision\\MongoDB_Exam_Patterns.pdf",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/ofppt_eff\\revision\\MySQL_Exam_Patterns.pdf",
+            "status": "clean",
+            "details": ""
+        }
+    ]
+}

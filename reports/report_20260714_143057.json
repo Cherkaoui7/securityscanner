@@ -1,0 +1,18 @@
+{
+    "scan_type": "Custom Scan: C:/Users/USER/Documents/car_shop/scripts",
+    "timestamp": "2026-07-14T14:30:57.107825",
+    "total_scanned": 2,
+    "threats_found": 0,
+    "results": [
+        {
+            "file": "C:/Users/USER/Documents/car_shop/scripts\\db_backup.ps1",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/scripts\\seed-mock-user.ts",
+            "status": "clean",
+            "details": ""
+        }
+    ]
+}

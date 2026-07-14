@@ -1,0 +1,13 @@
+{
+    "scan_type": "Custom Scan: C:\\Users\\USER\\Documents\\securityscanner\\rules",
+    "timestamp": "2026-07-14T14:45:35.479851",
+    "total_scanned": 1,
+    "threats_found": 0,
+    "results": [
+        {
+            "file": "C:\\Users\\USER\\Documents\\securityscanner\\rules\\malware.yar",
+            "status": "clean",
+            "details": ""
+        }
+    ]
+}

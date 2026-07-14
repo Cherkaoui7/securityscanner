@@ -1,0 +1,13 @@
+{
+    "scan_type": "Custom Scan: C:\\Users\\USER\\Documents\\securityscanner\\rules",
+    "timestamp": "2026-07-14T15:00:58.200009",
+    "total_scanned": 1,
+    "threats_found": 1,
+    "results": [
+        {
+            "file": "C:\\Users\\USER\\Documents\\securityscanner\\rules\\malware.yar",
+            "status": "malicious",
+            "details": "YARA.Suspicious_Strings"
+        }
+    ]
+}

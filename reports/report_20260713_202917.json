@@ -1,0 +1,78 @@
+{
+    "scan_type": "Custom Scan: C:/Users/USER/Documents/car_shop/phases",
+    "timestamp": "2026-07-13T20:29:17.705014",
+    "total_scanned": 14,
+    "threats_found": 0,
+    "results": [
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\1.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\10.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\11.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\12.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\13.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\14.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\2.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\3.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\4.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\5.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\6.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\7.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\7_1.md",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/Users/USER/Documents/car_shop/phases\\8.md",
+            "status": "clean",
+            "details": ""
+        }
+    ]
+}

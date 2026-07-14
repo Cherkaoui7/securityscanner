@@ -1,0 +1,54 @@
+2026-07-13 19:59:37,768 - ai.predictor - INFO - Training dummy LightGBM model for Heuristics...
+2026-07-13 19:59:41,442 - utils.scheduler - INFO - Background scheduler started. Daily scan scheduled for 02:00
+2026-07-13 19:59:47,702 - scanners.realtime - INFO - Real-Time Protection STARTED on C:\Users\USER\Downloads
+2026-07-13 20:00:47,760 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\Downloads\desktop.ini
+2026-07-13 20:02:45,254 - quarantine.manager - INFO - Successfully quarantined C:/games/GRID 2\grid2_avx.exe as grid2_avx.exe.20260713200243.qtn
+2026-07-13 20:02:50,343 - quarantine.manager - INFO - Successfully quarantined C:/games/GRID 2\steam_api.dll as steam_api.dll.20260713200250.qtn
+2026-07-13 20:12:47,456 - quarantine.manager - INFO - Successfully restored C:/games/GRID 2\steam_api.dll
+2026-07-13 20:12:51,169 - quarantine.manager - INFO - Successfully restored C:/games/GRID 2\grid2_avx.exe
+2026-07-13 20:22:07,887 - scanners.realtime - INFO - Real-Time Protection STARTED on C:\Users\USER\Downloads
+2026-07-13 20:22:17,467 - scanners.realtime - INFO - Real-Time Protection STOPPED
+2026-07-13 20:24:43,678 - scanners.realtime - INFO - Real-Time Protection STARTED on C:\Users\USER\Downloads
+2026-07-13 20:35:40,949 - scanners.realtime - INFO - Real-Time Protection STARTED on C:\Users\USER
+2026-07-13 20:35:52,786 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\BraveSoftware\Brave-Browser\User Data\Local State
+2026-07-13 20:40:11,182 - scanners.realtime - INFO - Real-Time Protection STARTED on C:\Users\USER
+2026-07-13 20:40:16,934 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\IconCache.db
+2026-07-13 20:42:53,824 - scanners.realtime - INFO - Real-Time Protection STARTED on C:\Users\USER
+2026-07-13 20:42:54,503 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\Temp\4b8b91fc-af4d-4f70-a810-b8425573d545.tmp
+2026-07-13 20:42:54,525 - scanners.signature - ERROR - Failed to hash C:\Users\USER\AppData\Local\Temp\4b8b91fc-af4d-4f70-a810-b8425573d545.tmp: [Errno 13] Permission denied: 'C:\\Users\\USER\\AppData\\Local\\Temp\\4b8b91fc-af4d-4f70-a810-b8425573d545.tmp'
+2026-07-13 20:42:54,528 - scanners.entropy - ERROR - Failed to calculate entropy for C:\Users\USER\AppData\Local\Temp\4b8b91fc-af4d-4f70-a810-b8425573d545.tmp: [Errno 13] Permission denied: 'C:\\Users\\USER\\AppData\\Local\\Temp\\4b8b91fc-af4d-4f70-a810-b8425573d545.tmp'
+2026-07-13 20:42:55,546 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\Tabbit\User Data\Default\IndexedDB\chrome-extension_iobiajbbjgoiehijaledajjiainhmafb_0.indexeddb.leveldb\LOG
+2026-07-13 20:42:57,820 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\Tabbit\User Data\Default\IndexedDB\chrome-extension_iobiajbbjgoiehijaledajjiainhmafb_0.indexeddb.leveldb\LOG.old
+2026-07-13 20:43:00,215 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\Tabbit\User Data\Default\IndexedDB\chrome-extension_iobiajbbjgoiehijaledajjiainhmafb_0.indexeddb.leveldb\000035.log
+2026-07-13 20:43:03,234 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\Documents\securityscanner\database\quarantine.db
+2026-07-13 20:43:05,556 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\BraveSoftware\Brave-Browser\User Data\Default\WebStorage\QuotaManager-journal
+2026-07-13 20:43:08,195 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\BraveSoftware\Brave-Browser\User Data\Default\WebStorage\QuotaManager
+2026-07-13 20:43:10,655 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\Temp\c295b812-728a-422d-8235-59fafdb877d4.tmp
+2026-07-13 20:43:10,678 - scanners.signature - ERROR - Failed to hash C:\Users\USER\AppData\Local\Temp\c295b812-728a-422d-8235-59fafdb877d4.tmp: [Errno 13] Permission denied: 'C:\\Users\\USER\\AppData\\Local\\Temp\\c295b812-728a-422d-8235-59fafdb877d4.tmp'
+2026-07-13 20:43:10,678 - scanners.entropy - ERROR - Failed to calculate entropy for C:\Users\USER\AppData\Local\Temp\c295b812-728a-422d-8235-59fafdb877d4.tmp: [Errno 13] Permission denied: 'C:\\Users\\USER\\AppData\\Local\\Temp\\c295b812-728a-422d-8235-59fafdb877d4.tmp'
+2026-07-13 20:43:11,699 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Roaming\Antigravity IDE\User\globalStorage\state.vscdb
+2026-07-13 20:43:16,253 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\BraveSoftware\Brave-Browser\User Data\Default\IndexedDB\chrome-extension_iidnbdjijdkbmajdffnidomddglmieko_0.indexeddb.leveldb\003036.log
+2026-07-13 20:43:19,751 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\BraveSoftware\Brave-Browser\User Data\Default\Secure Preferences
+2026-07-13 20:43:24,028 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\AppData\Local\BraveSoftware\Brave-Browser\User Data\Local State
+2026-07-14 14:17:09,343 - scanners.realtime - INFO - Real-Time Protection STARTED on C:\Users\USER
+2026-07-14 14:21:15,108 - scanners.realtime - INFO - Realtime Monitor caught file: C:\Users\USER\.gemini\antigravity-ide\bin\agentapi.bat
+2026-07-14 14:26:05,165 - quarantine.manager - INFO - Successfully quarantined C:\Users\USER\Documents\securityscanner\rules\malware.yar as malware.yar.20260714142605.qtn
+2026-07-14 14:26:32,411 - quarantine.manager - INFO - Successfully restored C:\Users\USER\Documents\securityscanner\rules\malware.yar
+2026-07-14 14:31:22,787 - quarantine.manager - INFO - Successfully quarantined C:\Users\USER\Documents\securityscanner\rules\malware.yar as malware.yar.20260714143122.qtn
+2026-07-14 14:32:00,979 - scanners.yara_scanner - WARNING - No YARA rules found.
+2026-07-14 14:32:54,117 - scanners.yara_scanner - WARNING - No YARA rules found.
+2026-07-14 14:33:23,677 - scanners.yara_scanner - WARNING - No YARA rules found.
+2026-07-14 14:34:29,797 - scanners.yara_scanner - WARNING - No YARA rules found.
+2026-07-14 14:34:42,053 - quarantine.manager - INFO - Successfully restored C:\Users\USER\Documents\securityscanner\rules\malware.yar
+2026-07-14 14:38:32,993 - quarantine.manager - INFO - Successfully quarantined C:\Users\USER\Documents\securityscanner\rules\malware.yar as malware.yar.20260714143832.qtn
+2026-07-14 14:39:45,676 - scanners.yara_scanner - WARNING - No YARA rules found.
+2026-07-14 14:41:43,312 - scanners.yara_scanner - WARNING - No YARA rules found.
+2026-07-14 14:42:03,934 - scanners.yara_scanner - WARNING - No YARA rules found.
+2026-07-14 14:43:40,185 - scanners.yara_scanner - WARNING - No YARA rules found.
+2026-07-14 14:44:37,365 - quarantine.manager - INFO - Successfully restored C:\Users\USER\Documents\securityscanner\rules\malware.yar
+2026-07-14 14:48:32,193 - quarantine.manager - INFO - Successfully quarantined C:\Users\USER\Documents\securityscanner\scanners\script_scanner.py as script_scanner.py.20260714144832.qtn
+2026-07-14 14:49:51,080 - quarantine.manager - ERROR - Failed to quarantine C:\Users\USER\Documents\securityscanner\venv\Lib\site-packages\ada92cb5d92a588d1b93__mypyc.cp312-win_amd64.pyd: [WinError 5] Accès refusé: 'C:\\Users\\USER\\Documents\\securityscanner\\venv\\Lib\\site-packages\\ada92cb5d92a588d1b93__mypyc.cp312-win_amd64.pyd'
+2026-07-14 14:50:38,495 - quarantine.manager - ERROR - Failed to quarantine C:\Users\USER\Documents\securityscanner\venv\Lib\site-packages\_brotli.cp312-win_amd64.pyd: [WinError 5] Accès refusé: 'C:\\Users\\USER\\Documents\\securityscanner\\venv\\Lib\\site-packages\\_brotli.cp312-win_amd64.pyd'
+2026-07-14 14:52:42,846 - quarantine.manager - ERROR - Failed to quarantine C:\Users\USER\Documents\securityscanner\venv\Lib\site-packages\backports\zstd\_zstd.cp312-win_amd64.pyd: [WinError 5] Accès refusé: 'C:\\Users\\USER\\Documents\\securityscanner\\venv\\Lib\\site-packages\\backports\\zstd\\_zstd.cp312-win_amd64.pyd'
+2026-07-14 14:58:19,993 - quarantine.manager - ERROR - Failed to quarantine C:\Users\USER\Documents\securityscanner\venv\Lib\site-packages\charset_normalizer\cd.cp312-win_amd64.pyd: [WinError 5] Accès refusé: 'C:\\Users\\USER\\Documents\\securityscanner\\venv\\Lib\\site-packages\\charset_normalizer\\cd.cp312-win_amd64.pyd'
+2026-07-14 15:00:58,189 - quarantine.manager - INFO - Successfully quarantined C:\Users\USER\Documents\securityscanner\rules\malware.yar as malware.yar.20260714150058.qtn

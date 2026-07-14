@@ -1,0 +1,53 @@
+{
+    "scan_type": "Custom Scan: C:/games/GRID 2/ai",
+    "timestamp": "2026-07-14T15:02:35.903238",
+    "total_scanned": 9,
+    "threats_found": 0,
+    "results": [
+        {
+            "file": "C:/games/GRID 2/ai\\ai_behaviour_fire.xml",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/games/GRID 2/ai\\ai_choreographer.xml",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/games/GRID 2/ai\\ai_driver_config.xml",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/games/GRID 2/ai\\ai_driver_parameter_mappings.xml",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/games/GRID 2/ai\\ai_vehicle_config.xml",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/games/GRID 2/ai\\ai_vehicle_cornering_statistics.xml",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/games/GRID 2/ai\\ai_vehicle_statistics.xml",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/games/GRID 2/ai\\catchup.xml",
+            "status": "clean",
+            "details": ""
+        },
+        {
+            "file": "C:/games/GRID 2/ai\\collision_bias.xml",
+            "status": "clean",
+            "details": ""
+        }
+    ]
+}
