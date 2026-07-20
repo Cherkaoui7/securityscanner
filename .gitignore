@@ -1,0 +1,22 @@
+# Environments
+venv/
+.env
+
+# PyInstaller / Build
+build/
+dist/
+*.spec
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database Files
+database/*.db
+
+# Local Reports and Logs
+logs/
+reports/
+quarantine/

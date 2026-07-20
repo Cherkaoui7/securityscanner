@@ -52,3 +52,4 @@
 2026-07-14 14:52:42,846 - quarantine.manager - ERROR - Failed to quarantine C:\Users\USER\Documents\securityscanner\venv\Lib\site-packages\backports\zstd\_zstd.cp312-win_amd64.pyd: [WinError 5] Accès refusé: 'C:\\Users\\USER\\Documents\\securityscanner\\venv\\Lib\\site-packages\\backports\\zstd\\_zstd.cp312-win_amd64.pyd'
 2026-07-14 14:58:19,993 - quarantine.manager - ERROR - Failed to quarantine C:\Users\USER\Documents\securityscanner\venv\Lib\site-packages\charset_normalizer\cd.cp312-win_amd64.pyd: [WinError 5] Accès refusé: 'C:\\Users\\USER\\Documents\\securityscanner\\venv\\Lib\\site-packages\\charset_normalizer\\cd.cp312-win_amd64.pyd'
 2026-07-14 15:00:58,189 - quarantine.manager - INFO - Successfully quarantined C:\Users\USER\Documents\securityscanner\rules\malware.yar as malware.yar.20260714150058.qtn
+2026-07-20 19:53:10,151 - scanners.yara_scanner - WARNING - No YARA rules found.
